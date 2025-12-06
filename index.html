@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VERO — Fine Fashion</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head> 
+<body class="light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VERO</a>
+
+       <nav class="nav" id="nav">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">Про нас</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button id="themeToggle" class="btn small">Тема</button>
+        <button id="burger" class="burger" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+   <main>
+    <section class="hero">
+      <img src="images/seasonal.png" alt="Банер магазину VERO" class="hero-img">
+      <div class="hero-cta">
+        <h1>VERO — Fine Fashion</h1>
+        <p>Стримана, елегантна і сучасна жіноча мода. Без зайвих кольорів — тільки стиль.</p>
+        <a class="btn" href="catalog.html">Перейти в каталог</a>
+      </div>
+    </section>
+
+   <section class="about-preview container">
+      <article>
+        <h2>Про магазин</h2>
+        <p>VERO — невеликий інтернет-бутик з добірною колекцією вечірніх та повсякденних образів. Фокус — простота, силует і якість.</p>
+        <ul>
+          <li>Категорії: сукні, сет-комплекти, верхній одяг</li>
+          <li>Оплатa: картка / накладений платіж</li>
+          <li>Доставка: по Україні</li>
+        </ul>
+      </article>
+      
+       <aside class="subscribe">
+        <h3>Підписатися</h3>
+        <form id="subscribeForm" class="form">
+          <label>
+            Ім'я
+            <input type="text" id="subName" name="name" placeholder="Твоє ім'я" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="subEmail" name="email" placeholder="name@mail.com" required />
+          </label>
+          <button class="btn" type="submit">Підписатися</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </aside>
+    </section>
+
+     <section class="skills container">
+      <h3>Наші переваги</h3>
+      <ol>
+        <li>Відбірні тканини</li>
+        <li>Ручна перевірка якості</li>
+        <li>Швидка упаковка</li>
+      </ol>
+      <table class="info-table" aria-label="Розклад роботи">
+        <thead>
+          <tr><th>День</th><th>Години</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Пн-Пт</td><td>10:00–19:00</td></tr>
+          <tr><td>Сб</td><td>10:00–16:00</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© VERO — 2025. Всі права захищені.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

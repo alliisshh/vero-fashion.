@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+<head>
+     <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Про нас — VERO</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VERO</a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html" aria-current="page">Про нас</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <button id="themeToggle3" class="btn small">Тема</button>
+        <button id="burger3" class="burger" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Наша команда</h2>
+      <p>Ми — невелика команда, що створює лімітовані колекції з акцентом на стриманість та якість.</p>
+    </section>
+
+     <section>
+      <h3>Контакти</h3>
+      <form id="contactForm" class="form">
+        <label>
+          Ім'я
+          <input type="text" id="contactName" required />
+        </label>
+        <label>
+             Email
+          <input type="email" id="contactEmail" required />
+        </label>
+        <label>
+          Повідомлення
+          <textarea id="contactMsg" required></textarea>
+        </label>
+        <button class="btn" type="submit">Надіслати</button>
+        <p id="contactMsgOut" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+
+   <footer class="site-footer">
+    <div class="container">
+      <p>© VERO — 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

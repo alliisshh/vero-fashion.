@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Каталог — VERO</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VERO</a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="about.html">Про нас</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <button id="themeToggle2" class="btn small">Тема</button>
+        <button id="burger2" class="burger" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalog-controls container">
+      <div class="filters">
+        <button class="filter-btn active" data-cat="all">Всі</button>
+        <button class="filter-btn" data-cat="dress">Сукні</button>
+        <button class="filter-btn" data-cat="set">Сети</button>
+      </div>
+
+       <div class="search">
+        <input id="searchInput" type="search" placeholder="Пошук за назвою..." />
+      </div>
+    </section>
+
+
+     <section class="products container" id="productsGrid">
+      <!-- product cards -->
+      <article class="product-card" data-cat="dress">
+        <img src="images/product1.jpg" alt="Чорна сукня VERO" />
+        <h4 class="prod-title">Елегантна чорна сукня</h4>
+        <p class="prod-price">₴1499</p>
+        <p class="prod-short">Тканина з ледь помітним блиском. Підійде для вечірки.</p>
+        <button class="btn show-more">Показати більше</button>
+        <div class="prod-full hide">
+          <p>Деталі: корсетна форма, довжина міні, тонка сіточка на рукавах.</p>
+        </div>
+      </article>
+
+
+       <article class="product-card" data-cat="set">
+        <img src="images/product5.jpg" alt="Коричневий сет VERO" />
+        <h4 class="prod-title">Комфортний сет коричневий</h4>
+        <p class="prod-price">₴1199</p>
+        <p class="prod-short">Піджачний крій + широкі штани. Повсякденний лук.</p>
+        <button class="btn show-more">Показати більше</button>
+        <div class="prod-full hide">
+          <p>Деталі: щільний бавовняний футер, пояс на резинці.</p>
+        </div>
+      </article>
+
+       </section>
+
+         <section class="gallery container">
+      <h3>Галерея</h3>
+      <div class="slider">
+        <button id="prev">←</button>
+        <div class="slide-view">
+          <img id="slideImg" src="images/product1.jpg" alt="Галерея VERO" />
+        </div>
+        <button id="next">→</button>
+      </div>
+    </section>
+  </main>
+
+   <footer class="site-footer">
+    <div class="container">
+      <p>© VERO — 2025</p>
+    </div>
+  </footer>
+
+   <script src="js/script.js"></script>
+</body>
+</html>
